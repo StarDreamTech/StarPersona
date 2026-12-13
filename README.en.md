@@ -1,10 +1,12 @@
 # StarPersona (星相)
 
-<img src="public/icon.svg" width="64" height="64" alt="StarPersona icon">
+<img src="public/icon.svg" width="72" height="72" alt="StarPersona icon">
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project Homepage & Editions](https://stardreamfly.com/projects/starpersona/)
 
-StarPersona is a local desktop app for managing [Camoufox](https://github.com/daijro/camoufox) browser profiles. Each profile has its own browser data directory. The app uses Tauri 2, Rust, Vue 3 and TypeScript. It has been tested on Apple Silicon macOS; Windows and Linux builds and runtime behavior have not yet been verified.
+StarPersona (Open-Source Community Edition) is a local desktop app for managing [Camoufox](https://github.com/daijro/camoufox) browser profiles. Each profile has its own browser data directory. The app uses Tauri 2, Rust, Vue 3 and TypeScript. It has been tested on Apple Silicon macOS; Windows and Linux builds and runtime behavior have not yet been verified.
+
+> **Community vs. Pro**: This repository is the MIT-licensed open-source edition focused on local profile isolation, proxy management, shared bookmarks and basic launch workflows. For commercial multi-account fingerprint stability, high-concurrency isolation and priority support, see the [StarPersona Homepage & Pricing](https://stardreamfly.com/projects/starpersona/#pricing).
 
 ## Open the app on a Mac
 

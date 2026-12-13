@@ -1,10 +1,12 @@
 # 星相 StarPersona
 
-<img src="public/icon.svg" width="64" height="64" alt="星相图标">
+<img src="public/icon.svg" width="72" height="72" alt="星相图标">
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目主页与版本说明](https://stardreamfly.com/projects/starpersona/)
 
-星相是基于 [Camoufox](https://github.com/daijro/camoufox) 的开源桌面浏览器环境管理器。每个环境使用独立的数据目录。当前已验证 Apple Silicon macOS，Windows 和 Linux 尚未验收。
+星相（开源社区版）是基于 [Camoufox](https://github.com/daijro/camoufox) 的本地桌面浏览器环境管理器。每个环境使用独立的数据目录。当前已验证 Apple Silicon macOS，Windows 和 Linux 尚未验收。
+
+> **社区版与 Pro 版说明**：本仓库为 MIT 开源社区版，聚焦本地多环境隔离、代理管理、共享书签与基础启动能力。如需企业级多账号指纹稳定性、高并发隔离与商业技术支持，请参阅 [星相官网主页与付费方案](https://stardreamfly.com/projects/starpersona/#pricing)。
 
 ## 在 Mac 上打开
 
