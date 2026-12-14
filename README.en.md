@@ -1,4 +1,4 @@
-# StarPersona (星相)
+# StarPersona Community (星相社区版)
 
 <img src="public/icon.svg" width="72" height="72" alt="StarPersona icon">
 
@@ -13,7 +13,7 @@ StarPersona (Open-Source Community Edition) is a local desktop app for managing 
 If you have already built the macOS app, run this from the project root:
 
 ```sh
-open src-tauri/target/release/bundle/macos/StarPersona.app
+open "src-tauri/target/release/bundle/macos/StarPersona Community.app"
 ```
 
 A fresh clone contains source code. To launch the desktop app from source, install Node.js 22.12 or later, npm, the pinned Rust 1.90.0 toolchain and the [Tauri platform prerequisites](https://v2.tauri.app/start/prerequisites/). Then run:

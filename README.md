@@ -1,4 +1,4 @@
-# 星相 StarPersona
+# 星相社区版 · StarPersona Community
 
 <img src="public/icon.svg" width="72" height="72" alt="星相图标">
 
@@ -13,7 +13,7 @@
 如果项目已经打包，在项目根目录运行：
 
 ```sh
-open src-tauri/target/release/bundle/macos/StarPersona.app
+open "src-tauri/target/release/bundle/macos/StarPersona Community.app"
 ```
 
 如果刚克隆仓库，`.app` 需要先构建；也可以按下方开发步骤直接启动桌面版。第一次使用时，新建一个**本地直连**环境，点「打开」。如果界面没有找到浏览器，点「配置内核」选择 `Camoufox.app`。
@@ -105,7 +105,7 @@ macOS 只生成 `.app`：
 npm run tauri build -- --bundles app
 ```
 
-产物位于 `src-tauri/target/release/bundle/macos/StarPersona.app`。当前在 Apple Silicon macOS 上验证；Windows、Linux 的平台构建和实际运行仍需分别验收。发布版本尚未签名、公证。
+产物位于 `src-tauri/target/release/bundle/macos/StarPersona Community.app`。当前在 Apple Silicon macOS 上验证；Windows、Linux 的平台构建和实际运行仍需分别验收。发布版本尚未签名、公证。
 
 ## 数据
 

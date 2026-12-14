@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "StarPersona",
+  "productName": "StarPersona Community",
   "version": "0.2.0",
   "identifier": "app.starpersona.desktop",
   "build": {
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "星相 StarPersona",
+        "title": "星相社区版 · StarPersona Community",
         "width": 1480,
         "height": 940,
         "minWidth": 1060,
@@ -37,7 +37,7 @@
       "icons/icon.ico"
     ],
     "category": "Productivity",
-    "shortDescription": "星相 · 浏览器环境管理",
+    "shortDescription": "星相社区版 · 开源浏览器环境管理",
     "copyright": "Copyright © 2026 StarPersona"
   }
 }
