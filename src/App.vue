@@ -731,11 +731,13 @@ onBeforeUnmount(() => {
         aria-label="星相工作空间"
         @click.prevent="navigate('profiles')"
       >
-        <span class="brand-mark"
-          ><Sparkles :size="23" :stroke-width="1.7"
-        /></span>
-        <span class="brand-text">星相<span>StarPersona</span></span
-        ><span class="version">BETA</span>
+        <img
+          class="brand-mark-img"
+          src="/icon.svg"
+          alt="星相社区版图标"
+        />
+        <span class="brand-text">星相社区版<span>StarPersona CE</span></span
+        ><span class="version">CE</span>
       </a>
       <button class="workspace-switch" @click="navigate('settings')">
         <span class="workspace-icon"><Grid2X2 :size="17" /></span
@@ -2016,12 +2018,12 @@ onBeforeUnmount(() => {
               </button>
             </section>
             <section class="about-card">
-              <span class="brand-mark"><Sparkles :size="26" /></span>
-              <h3>星相 StarPersona</h3>
+              <img class="brand-mark-img about-logo" src="/icon.svg" alt="星相社区版图标" />
+              <h3>星相社区版 · StarPersona Community</h3>
               <p>独立的身份，有序的工作空间。</p>
               <button v-if="desktop" class="button secondary" :disabled="updating||!!browser.instances.length" @click="upgrade">{{updating?'Homebrew 更新中…':'通过 Homebrew 检查并更新'}}</button>
-              <span>v0.2.0 Beta · Tauri 2 + Rust + Vue 3</span
-              ><small>开源 · 本地优先 · MIT License</small>
+              <span>v0.2.0 · Tauri 2 + Rust + Vue 3</span
+              ><small>开源社区版 · 本地优先 · MIT License</small>
             </section>
           </div>
         </template>
